@@ -11,7 +11,7 @@ Memprediksi Hoax dari gambar dan text (`Binary Classification`).
 | Model               | [disini](https://www.kaggle.com/pencarikebahagiaan/modelku) |
 
 ## Preprocess Data
-Preprocessing data.
+Preprocessing data [here](https://github.com/Hyuto/BDC-Satria-Data/wiki/Preprocessing-Code).
 ### Script preprocess:
 ```
 Preprocess code/
