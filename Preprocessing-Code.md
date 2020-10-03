@@ -1,7 +1,7 @@
 # Preprocessing Code Catatan Cakrawala
 Python code untuk proses `preprocessing` Catatan Cakrawala.
 
-## 1. `RPU.py`
+## 1. [`RPU.py`](https://github.com/Hyuto/BDC-Satria-Data/blob/master/Preprocess%20code/RPU.py)
 Script untuk `Preprocessing`, `Augmentasi`, dan `Up-Sample data` pada data gambar.
 
 Fungsi :
@@ -20,7 +20,7 @@ python RPU.py PATH-FOLDER-DATA-LATIH-GAMBAR \
                 UP_SAMPLES:0.5-1-2 UP_SAMPLE_CLASS:0
 ```
 
-## 2. `Preprocess.py`
+## 2. [`Preprocess.py`](https://github.com/Hyuto/BDC-Satria-Data/blob/master/Preprocess%20code/Preprocess.py)
 Script untuk `Preprocessing` pada data text.
 
 Fungsi :
