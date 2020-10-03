@@ -1,5 +1,5 @@
-# Big Data Competition - Satria Data 2020
-Project team **Catatan Cakrawala** pada lomba `Big Data Competition - Satria Data 2020`
+# Big Data Challenge - Satria Data 2020
+Project team **Catatan Cakrawala** pada lomba `Big Data Challenge - Satria Data 2020`
 ### Task
 Memprediksi Hoax dari gambar dan text (`Binary Classification`).
 
@@ -7,11 +7,11 @@ Memprediksi Hoax dari gambar dan text (`Binary Classification`).
 | Keterangan          | Laman Kontent |
 |   -------------     |:-------------:| 
 | Website sumber data | [turnbackhoax.id](http://turnbackhoax.id/)                  |
-| Kaggle Data         | [dsini](https://www.kaggle.com/wahyusetianto/data-bdc)      |
+| Kaggle Data         | [disini](https://www.kaggle.com/wahyusetianto/data-bdc)      |
 | Model               | [disini](https://www.kaggle.com/pencarikebahagiaan/modelku) |
 
 ## Preprocess Data
-Preprocessing data [here](https://github.com/Hyuto/BDC-Satria-Data/wiki/Preprocessing-Code).
+Preprocessing data.
 ### Script preprocess:
 ```
 Preprocess code/
@@ -25,12 +25,12 @@ Preprocess code/
 ### Data Gambar
 1. Checking Missing Data
 1. Karena ukuran gambar yang berbeda - beda maka diambil sample tengah - tengah tiap gambar.<br>
-    <img src = "https://github.com/Hyuto/BDC-Satria-Data/blob/master/Sample%20Images/1.jpg?raw=true" alt = "prep 1" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
+    <img src = "Sample Images/1.jpg" alt = "prep 1" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
 1. Resize gambar ke ukuran 512 x 512<br>
 1. Upsampling dengan Augmentasi data.<br>
 Up Sampling data gambar kelas 0 sebesar : 50%, 100%, dan 200%, dengan menggunakan `augmentasi`. Augmentasi yang akan digunakan pada data gambar yaitu:<br>
 `Rotasi secara acak pada rentang -70 sd. 70 derajad`<br>
-    <img src = "https://github.com/Hyuto/BDC-Satria-Data/blob/master/Sample%20Images/2.png?raw=true" alt = "prep 2" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
+    <img src = "Sample Images/2.png" alt = "prep 2" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
 
 ### Data Text
 1. Drop `duplicate value` pada data text
