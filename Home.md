@@ -25,12 +25,12 @@ Preprocess code/
 ### Data Gambar
 1. Checking Missing Data
 1. Karena ukuran gambar yang berbeda - beda maka diambil sample tengah - tengah tiap gambar.<br>
-    <img src = "https://raw.githubusercontent.com/Hyuto/BDC-Satria-Data/master/Sample%20Images/1.jpg" alt = "prep 1" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
+    <img src = "Sample Images/1.jpg" alt = "prep 1" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
 1. Resize gambar ke ukuran 512 x 512<br>
 1. Upsampling dengan Augmentasi data.<br>
 Up Sampling data gambar kelas 0 sebesar : 50%, 100%, dan 200%, dengan menggunakan `augmentasi`. Augmentasi yang akan digunakan pada data gambar yaitu:<br>
 `Rotasi secara acak pada rentang -70 sd. 70 derajad`<br>
-    <img src = "https://raw.githubusercontent.com/Hyuto/BDC-Satria-Data/master/Sample%20Images/2.png" alt = "prep 2" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
+    <img src = "Sample Images/2.png" alt = "prep 2" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
 
 ### Data Text
 1. Drop `duplicate value` pada data text
@@ -38,14 +38,14 @@ Up Sampling data gambar kelas 0 sebesar : 50%, 100%, dan 200%, dengan menggunaka
 Melakukan masking untuk kata kata yang mengandung `URL, Hashtag, Tag, Emoji`
     ```
     # Contoh
-    Website Statistika UNJ adalah http://fmipa.unj.ac.id/statistika/
-    BEM Statistika UNJ #AltairBergerakMengukir
+    Website Google adalah http://google.com
+    Jangan lupa pakai masker #StaySafe
     @jokowi adalah presiden RI
     Lucu 😂
 
     # Encode
-    Website Statistika UNJ adalah MASKURLS1MASK
-    BEM Statistika UNJ MASKHASHTAGS1MASK
+    Website Google adalah MASKURLS1MASK
+    Jangan lupa pakai masker MASKHASHTAGS1MASK
     MASKTAGS1MASK adalah presiden RI
     Lucu MASKEMOJIS1MASK
     ```
@@ -62,10 +62,10 @@ Melakukan normalisasi text yang berkaita dengan tanda baca berdasarkan kaidah pe
 Mengembalikan konten yang di `encode` sebelumnya.
     ```
     # Contoh
-    Website Statistika UNJ adalah MASKURLS1MASK
+    Website Google adalah MASKURLS1MASK
 
     # Decode
-    Website Statistika UNJ adalah http://fmipa.unj.ac.id/statistika/
+    Website Google adalah http://google.com
     ```
 1. Clear String Punctuation<br>
 Menghapus tanda baca dari data text
